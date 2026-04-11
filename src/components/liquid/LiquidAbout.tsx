@@ -37,7 +37,7 @@ export function LiquidAbout() {
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
             {[
               { label: 'Years in Tech', value: counters.yearsRn },
-              { label: 'Projects Shipped', value: counters.appsShipped },
+              { label: 'Projects', value: counters.appsShipped },
               { label: 'Conferences', value: counters.conferences },
               { label: 'Countries', value: counters.countries },
             ].map((item, i) => (

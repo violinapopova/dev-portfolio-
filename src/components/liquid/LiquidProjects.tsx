@@ -80,8 +80,8 @@ export function LiquidProjects() {
             </Reveal>
             <Reveal delay={60}>
               <h2 className="font-syne font-extrabold text-4xl sm:text-5xl">
-                <span className="liquid-gradient">Projects</span>
-                <span className="text-white"> That Ship</span>
+                <span className="text-white">Some of My</span>
+                <span className="liquid-gradient"> Projects</span>
               </h2>
             </Reveal>
           </div>

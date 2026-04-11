@@ -57,9 +57,9 @@ export const SITE = {
   heroLine: '— Speaker at international conferences across Europe —',
   aboutBio: `I'm a software developer focused on building cross-platform applications with performant, well-structured code and thoughtful UX. I co-founded Frontend Queens, where we create space for women to grow through hands-on learning, live coding, and shared experience. When I'm not shipping products, I'm on stage sharing what I've learned.`,
   counters: {
-    yearsRn: 8,
-    appsShipped: 15,
-    conferences: 8,
+    yearsRn: 10,
+    appsShipped: 50,
+    conferences: 10,
     countries: 8,
   },
   footerTag: 'Portfolio by Violina Popova',
@@ -163,13 +163,13 @@ export const GALLERY_IMAGES: GalleryImage[] = [
     src: '/images/gallery/react-advanced-london.jpg',
     alt: 'React Advanced London',
     event: 'React Advanced London 2025',
-    size: 'medium',
+    size: 'small',
   },
   {
     src: '/images/gallery/react-native-london.png',
     alt: 'React Native London',
     event: 'React Native London 2025',
-    size: 'medium',
+    size: 'small',
   },
   {
     src: '/images/gallery/WT_Skopje.jpg',
@@ -181,7 +181,7 @@ export const GALLERY_IMAGES: GalleryImage[] = [
     src: '/images/gallery/whatthestack.jpg',
     alt: 'WhatTheStack',
     event: 'WhatTheStack Skopje 2025',
-    size: 'medium',
+    size: 'small',
   },
   {
     src: '/images/gallery/react-universe.jpg',
@@ -193,13 +193,13 @@ export const GALLERY_IMAGES: GalleryImage[] = [
     src: '/images/gallery/react-paris.jpg',
     alt: 'React Paris',
     event: 'React Paris 2025',
-    size: 'medium',
+    size: 'small',
   },
   {
     src: '/images/gallery/rtc.jpg',
     alt: 'RTC.ON Krakow',
     event: 'RTC.ON Conference Krakow 2024',
-    size: 'medium',
+    size: 'small',
   },
   {
     src: '/images/gallery/rtc-on.JPG',
