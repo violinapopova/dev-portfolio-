@@ -1,0 +1,13 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="#000000" xmlns="http://www.w3.org/2000/svg">
+  <!-- Butterfly body (vertical line) -->
+  <rect x="11.5" y="4" width="1" height="16" fill="currentColor"/>
+  <!-- Left upper wing -->
+  <path d="M11.5 8C7.5 8 4 10 2 12c0-2 2-4 6-4s3.5 0 3.5 0z" fill="currentColor"/>
+  <!-- Left lower wing -->
+  <path d="M11.5 16C7.5 16 4 14 2 12c0 2 2 4 6 4s3.5 0 3.5 0z" fill="currentColor"/>
+  <!-- Right upper wing -->
+  <path d="M12.5 8c4 0 7.5 2 9.5 4c0-2-2-4-6-4s-3.5 0-3.5 0z" fill="currentColor"/>
+  <!-- Right lower wing -->
+  <path d="M12.5 16c4 0 7.5-2 9.5-4c0 2-2 4-6 4s-3.5 0-3.5 0z" fill="currentColor"/>
+</svg>
+
