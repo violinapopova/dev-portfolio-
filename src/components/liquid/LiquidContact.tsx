@@ -164,7 +164,7 @@ export function LiquidContact() {
 
         <div className="flex justify-center gap-4 mt-10">
           <a
-            href="https://github.com"
+            href="https://github.com/violinapopova"
             target="_blank"
             rel="noopener noreferrer"
             className="glass rounded-full w-12 h-12 flex items-center justify-center hover:glow-cyan transition"
@@ -173,7 +173,7 @@ export function LiquidContact() {
             <Github size={20} className="text-cyan-neon" />
           </a>
           <a
-            href="https://twitter.com"
+            href="https://x.com/PopovaViolina"
             target="_blank"
             rel="noopener noreferrer"
             className="glass rounded-full w-12 h-12 flex items-center justify-center hover:glow-magenta transition"
@@ -182,7 +182,7 @@ export function LiquidContact() {
             <span className="text-cyan-neon font-mono text-xs">𝕏</span>
           </a>
           <a
-            href="https://linkedin.com"
+            href="https://www.linkedin.com/in/violipopova/"
             target="_blank"
             rel="noopener noreferrer"
             className="glass rounded-full w-12 h-12 flex items-center justify-center hover:glow-cyan transition"
