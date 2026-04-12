@@ -131,16 +131,32 @@ export function LiquidProjects() {
                   </span>
                 ))}
               </div>
-              <div className="flex gap-3">
-                <span className="btn-liquid glass rounded-xl px-6 py-3 font-mono text-sm text-white/60 inline-flex items-center gap-2 cursor-default">
-                  <ExternalLink size={14} />
-                  Demo
-                </span>
-                <span className="btn-liquid glass rounded-xl px-6 py-3 font-mono text-sm text-white/60 inline-flex items-center gap-2 cursor-default">
-                  <Github size={14} />
-                  Source
-                </span>
-              </div>
+              {(modal.demoUrl || modal.sourceUrl) && (
+                <div className="flex flex-wrap gap-3">
+                  {modal.demoUrl && (
+                    <a
+                      href={modal.demoUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn-liquid glass-card rounded-xl px-6 py-3 font-mono text-sm text-cyan-neon glow-cyan inline-flex items-center gap-2 transition hover:opacity-90"
+                    >
+                      <ExternalLink size={14} aria-hidden />
+                      Demo
+                    </a>
+                  )}
+                  {modal.sourceUrl && (
+                    <a
+                      href={modal.sourceUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn-liquid glass-card rounded-xl px-6 py-3 font-mono text-sm text-cyan-neon glow-cyan inline-flex items-center gap-2 transition hover:opacity-90"
+                    >
+                      <Github size={14} aria-hidden />
+                      Source
+                    </a>
+                  )}
+                </div>
+              )}
             </div>
           )}
         </div>

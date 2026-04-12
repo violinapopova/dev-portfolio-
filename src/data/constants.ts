@@ -41,6 +41,8 @@ export interface LiquidProject {
   tech: string[];
   emoji: string;
   color: 'cyan' | 'magenta';
+  demoUrl?: string;
+  sourceUrl?: string;
 }
 
 export interface ExpertiseItem {
@@ -99,56 +101,62 @@ export const CONFERENCE_TOPICS: string[] = [
 export const LIQUID_PROJECTS: LiquidProject[] = [
   {
     id: 'p1',
-    title: 'Cyber Security Dashboard',
+    title: 'React Native Wallet',
     desc:
-      'A real-time threat monitoring dashboard designed for enterprise security teams. Built with React, D3.js, and Firebase.',
-    tech: ['React', 'D3.js', 'Firebase', 'TypeScript'],
-    emoji: '🛡️',
+      'A cross-platform wallet / expense tracker built with Expo and a small Express API. Users sign in with Clerk, then add income and expenses; data is stored per user in PostgreSQL (Neon).',
+    tech: ['React Native', 'Expo', 'Express', 'Clerk', 'PostgreSQL', 'Neon'],
+    emoji: '👛',
     color: 'cyan',
+    sourceUrl: 'https://github.com/violinapopova/react-native-wallet',
   },
   {
     id: 'p2',
-    title: 'E-Commerce API',
+    title: 'E-Commerce App',
     desc:
-      'Scalable REST API handling payments, inventory, and user authentication with Node.js, Express, and MongoDB.',
-    tech: ['Node.js', 'Express', 'MongoDB'],
+      'Full-featured e-commerce web app built with Next.js and TypeScript, integrating Sanity for content management, shopping cart functionality, and Clerk for authentication.',
+    tech: ['Next.js', 'Headless CMS', 'Node.js', 'Express', 'Tailwind CSS'],
     emoji: '🛒',
     color: 'magenta',
+    sourceUrl: 'https://github.com/violinapopova/ecommerce-app',
   },
   {
     id: 'p3',
-    title: 'Portfolio v1',
-    desc: 'Previous portfolio featuring WebGL experiments and bold visual design.',
-    tech: ['HTML', 'SCSS', 'Vanilla JS'],
-    emoji: '✨',
+    title: 'Local Bites',
+    desc: 'A React Native mobile app built with Expo and TypeScript that lets users browse and search nearby restaurants, with Firebase Firestore integration for restaurant data.',
+    tech: ['React Native', 'Firebase', 'Firestore', 'Expo', 'TypeScript'],
+    emoji: '📍',
     color: 'cyan',
+    sourceUrl: 'https://github.com/violinapopova/local-bites',
   },
   {
     id: 'p4',
-    title: 'Frontend Queens',
+    title: 'AI Chatbot',
     desc:
-      'Community platform for hands-on learning, live coding workshops, and webinars for women in frontend.',
-    tech: ['React', 'Community', 'Education'],
-    emoji: '👑',
+      'Conversational AI chatbot for mobile built with React Native and Expo, powered by Google Gemini. Includes real-time messaging and text-to-speech functionality using Expo Speech.',
+    tech: ['React Native', 'Google Gemini', 'Expo', 'Expo Speech'],
+    emoji: '🤖',
     color: 'magenta',
+    sourceUrl: 'https://github.com/violinapopova/queens-chatbot',
   },
   {
     id: 'p5',
-    title: 'Cross-Platform Apps',
+    title: 'Milan Explorer',
     desc:
-      'Production mobile and web experiences with shared architecture, performance budgets, and accessible UI.',
-    tech: ['React Native', 'React', 'TypeScript'],
+      'A beautiful React Native city guide app built with Expo and TypeScript, featuring discover feed, interactive map, detailed attraction screens, and AsyncStorage favorites.',
+    tech: ['React Native', 'Google Maps API', 'TypeScript', 'Expo', 'AsyncStorage'],
     emoji: '📲',
     color: 'cyan',
+    sourceUrl: 'https://github.com/violinapopova/milan-explorer',
   },
   {
     id: 'p6',
     title: 'Experimentation Stack',
     desc:
       'Feature flags and A/B testing infrastructure helping teams ship with confidence on web and native.',
-    tech: ['React', 'Analytics', 'RN'],
+    tech: ['React Native', 'Analytics', 'Expo'],
     emoji: '📊',
     color: 'magenta',
+    sourceUrl: 'https://github.com/violinapopova/react-native-london-2025-ab-testing-workshop',
   },
 ];
 
