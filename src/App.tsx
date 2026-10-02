@@ -4,6 +4,7 @@ import { AmbientBackground } from './components/liquid/AmbientBackground';
 import { LiquidNavigation } from './components/liquid/LiquidNavigation';
 import { LiquidHero } from './components/liquid/LiquidHero';
 import { LiquidAbout } from './components/liquid/LiquidAbout';
+import { LiquidCommunity } from './components/liquid/LiquidCommunity';
 import { LiquidExpertise } from './components/liquid/LiquidExpertise';
 import { LiquidProjects } from './components/liquid/LiquidProjects';
 import { LiquidSpeaking } from './components/liquid/LiquidSpeaking';
@@ -14,6 +15,7 @@ import './App.css';
 const PATH_TO_SECTION: Record<string, string> = {
   '/': '#hero',
   '/about': '#about',
+  '/community': '#community',
   '/expertise': '#expertise',
   '/skills': '#expertise',
   '/projects': '#projects',
@@ -37,13 +39,15 @@ function HomePage() {
     <>
       <LiquidHero />
       <div className="section-sep" />
+      <LiquidSpeaking />
+      <div className="section-sep" />
       <LiquidAbout />
       <div className="section-sep" />
-      <LiquidExpertise />
+      <LiquidCommunity />
       <div className="section-sep" />
       <LiquidProjects />
       <div className="section-sep" />
-      <LiquidSpeaking />
+      <LiquidExpertise />
       <div className="section-sep" />
       <LiquidContact />
     </>
@@ -58,6 +62,7 @@ export default function App() {
       <Routes>
         <Route path="/" element={<HomePage />} />
         <Route path="/about" element={<HomePage />} />
+        <Route path="/community" element={<HomePage />} />
         <Route path="/expertise" element={<HomePage />} />
         <Route path="/skills" element={<HomePage />} />
         <Route path="/projects" element={<HomePage />} />

@@ -59,7 +59,7 @@ export const SITE = {
   heroLine: '— Speaker at international conferences across Europe —',
   aboutBio: `I'm a software developer focused on building cross-platform applications with performant, well-structured code and thoughtful UX. I co-founded Frontend Queens, where we create space for women to grow through hands-on learning, live coding, and shared experience. When I'm not shipping products, I'm on stage sharing what I've learned.`,
   counters: {
-    yearsRn: 10,
+    yearsRn: 11,
     appsShipped: 50,
     conferences: 10,
     countries: 8,
@@ -69,11 +69,35 @@ export const SITE = {
 
 export const NAV_LINKS: NavLink[] = [
   { name: 'Home', href: '#hero', section: 'hero' },
-  { name: 'About', href: '#about', section: 'about' },
-  { name: 'Expertise', href: '#expertise', section: 'expertise' },
-  { name: 'Projects', href: '#projects', section: 'projects' },
   { name: 'Speaking', href: '#speaking', section: 'speaking' },
+  { name: 'About', href: '#about', section: 'about' },
+  { name: 'Community', href: '#community', section: 'community' },
+  { name: 'Projects', href: '#projects', section: 'projects' },
+  { name: 'Expertise', href: '#expertise', section: 'expertise' },
   { name: 'Contact', href: '#contact', section: 'contact' },
+];
+
+export const COMMUNITY_SESSIONS: { title: string; youtubeId: string }[] = [
+  {
+    title: 'Design Patterns Study Group Session 1: Foundational Creational Patterns & Component Logic',
+    youtubeId: '066TCgUQDkE',
+  },
+  {
+    title: 'Design Patterns Study Group Session 2: Managing Relationships & Communication',
+    youtubeId: 'hmoiFxCaPDY',
+  },
+  {
+    title: 'Build Your Own Chatbot with React Native, Expo & Gemini AI',
+    youtubeId: 'oXNhXEjWGJk',
+  },
+  {
+    title: 'Build a Restaurant Recommendations App with React Native, Expo & Firebase — Part 1',
+    youtubeId: 'AAD3QeB1IBI',
+  },
+  {
+    title: 'Build a Restaurant Recommendations App with React Native, Expo & Firebase — Part 2',
+    youtubeId: 'XhT7bm24oWQ',
+  },
 ];
 
 export const EXPERTISE_ITEMS: ExpertiseItem[] = [
@@ -101,66 +125,55 @@ export const CONFERENCE_TOPICS: string[] = [
 export const LIQUID_PROJECTS: LiquidProject[] = [
   {
     id: 'p1',
+    title: 'Ask Clara',
+    desc:
+      'Accessible AI companion that explains suspicious messages in plain language: a risk level, warning signs, and one safest next step. A Strands agent on Amazon Bedrock returns structured output, validated end to end so a bad model response never reaches the person asking for help.',
+    tech: ['Next.js', 'Strands Agents', 'Amazon Bedrock', 'Zod'],
+    emoji: '🛡️',
+    color: 'cyan',
+    sourceUrl: 'https://github.com/frontendqueens/Ask-Clara',
+  },
+  {
+    id: 'p2',
+    title: 'Lumina Flow',
+    desc:
+      'On-device wellness app: mood check-ins, journaling, guided breathing, and streaks. Zustand slices persist locally; Reanimated drives the motion without a backend.',
+    tech: ['React Native', 'Expo', 'TypeScript', 'Reanimated'],
+    emoji: '🌙',
+    color: 'magenta',
+    sourceUrl: 'https://github.com/violinapopova/lumina-flow',
+  },
+  {
+    id: 'p3',
     title: 'React Native Wallet',
     desc:
-      'A cross-platform wallet / expense tracker built with Expo and a small Express API. Users sign in with Clerk, then add income and expenses; data is stored per user in PostgreSQL (Neon).',
-    tech: ['React Native', 'Expo', 'Express', 'Clerk', 'PostgreSQL', 'Neon'],
+      'Cross-platform expense tracker with Clerk auth and a small Express API. Income and expenses are stored per user in Postgres on Neon.',
+    tech: ['React Native', 'Expo', 'Express', 'PostgreSQL'],
     emoji: '👛',
     color: 'cyan',
     sourceUrl: 'https://github.com/violinapopova/react-native-wallet',
   },
-  {
-    id: 'p2',
-    title: 'E-Commerce App',
-    desc:
-      'Full-featured e-commerce web app built with Next.js and TypeScript, integrating Sanity for content management, shopping cart functionality, and Clerk for authentication.',
-    tech: ['Next.js', 'Headless CMS', 'Node.js', 'Express', 'Tailwind CSS'],
-    emoji: '🛒',
-    color: 'magenta',
-    sourceUrl: 'https://github.com/violinapopova/ecommerce-app',
-  },
-  {
-    id: 'p3',
-    title: 'Local Bites',
-    desc: 'A React Native mobile app built with Expo and TypeScript that lets users browse and search nearby restaurants, with Firebase Firestore integration for restaurant data.',
-    tech: ['React Native', 'Firebase', 'Firestore', 'Expo', 'TypeScript'],
-    emoji: '📍',
-    color: 'cyan',
-    sourceUrl: 'https://github.com/violinapopova/local-bites',
-  },
-  {
-    id: 'p4',
-    title: 'AI Chatbot',
-    desc:
-      'Conversational AI chatbot for mobile built with React Native and Expo, powered by Google Gemini. Includes real-time messaging and text-to-speech functionality using Expo Speech.',
-    tech: ['React Native', 'Google Gemini', 'Expo', 'Expo Speech'],
-    emoji: '🤖',
-    color: 'magenta',
-    sourceUrl: 'https://github.com/violinapopova/queens-chatbot',
-  },
-  {
-    id: 'p5',
-    title: 'Milan Explorer',
-    desc:
-      'A beautiful React Native city guide app built with Expo and TypeScript, featuring discover feed, interactive map, detailed attraction screens, and AsyncStorage favorites.',
-    tech: ['React Native', 'Google Maps API', 'TypeScript', 'Expo', 'AsyncStorage'],
-    emoji: '📲',
-    color: 'cyan',
-    sourceUrl: 'https://github.com/violinapopova/milan-explorer',
-  },
-  {
-    id: 'p6',
-    title: 'Experimentation Stack',
-    desc:
-      'Feature flags and A/B testing infrastructure helping teams ship with confidence on web and native.',
-    tech: ['React Native', 'Analytics', 'Expo'],
-    emoji: '📊',
-    color: 'magenta',
-    sourceUrl: 'https://github.com/violinapopova/react-native-london-2025-ab-testing-workshop',
-  },
 ];
 
 export const GALLERY_IMAGES: GalleryImage[] = [
+  {
+    src: '/images/gallery/react-alicante.png',
+    alt: 'React Alicante',
+    event: 'React Alicante · Alicante, Spain 2026',
+    size: 'small',
+  },
+  {
+    src: '/images/gallery/react-summit-amsterdam.jpg',
+    alt: 'React Summit Amsterdam',
+    event: 'React Summit · Amsterdam, Netherlands 2026',
+    size: 'small',
+  },
+  {
+    src: '/images/gallery/plovdiv-conf.JPG',
+    alt: 'Plovdiv Conf',
+    event: 'Plovdiv Conf · Plovdiv, Bulgaria 2026',
+    size: 'small',
+  },
   {
     src: '/images/gallery/web-day-milan.jpg',
     alt: 'Web Day Conf Milan',
@@ -195,7 +208,7 @@ export const GALLERY_IMAGES: GalleryImage[] = [
     src: '/images/gallery/react-universe.jpg',
     alt: 'React Universe',
     event: 'React Universe Wroclaw 2025',
-    size: 'large',
+    size: 'small',
   },
   {
     src: '/images/gallery/react-paris.jpg',
@@ -248,6 +261,38 @@ export const PROJECTS: Project[] = [
 ];
 
 export const TALKS: Talk[] = [
+  {
+    title: 'Controlling Async Chaos in React with Effect-TS',
+    date: '2026',
+    event: 'React Alicante | Alicante, Spain',
+    category: 'talk',
+    type: 'Replay',
+    link: null,
+  },
+  {
+    title: 'Stop Guessing Your API: Contract-First React with OpenAPI',
+    date: '2026',
+    event: 'WeAreDevelopers World Congress · Curated | Berlin, Germany',
+    category: 'talk',
+    type: 'Replay',
+    link: null,
+  },
+  {
+    title: 'Stop Guessing Your API: Contract-First React with OpenAPI',
+    date: '2026',
+    event: 'React Summit | Amsterdam, Netherlands',
+    category: 'talk',
+    type: 'Replay',
+    link: null,
+  },
+  {
+    title: 'Abstraction Gravity: We Trained the AI on Our Worst Components',
+    date: '2026',
+    event: 'Plovdiv Conf | Plovdiv, Bulgaria',
+    category: 'talk',
+    type: 'Replay',
+    link: null,
+  },
   {
     title: 'Rethinking React: Bridging Web to Mobile with React Native',
     date: '2026',
@@ -342,6 +387,10 @@ function talkEmoji(event: string): string {
   if (/Poland|Wroclaw|Krakow/i.test(event)) return '🇵🇱';
   if (/France|Paris/i.test(event)) return '🇫🇷';
   if (/Italy|Milan/i.test(event)) return '🇮🇹';
+  if (/Bulgaria|Plovdiv/i.test(event)) return '🇧🇬';
+  if (/Netherlands|Amsterdam/i.test(event)) return '🇳🇱';
+  if (/Spain|Alicante/i.test(event)) return '🇪🇸';
+  if (/Berlin/i.test(event)) return '🇩🇪';
   return '📍';
 }
 

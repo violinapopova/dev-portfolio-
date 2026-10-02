@@ -70,7 +70,7 @@ export function LiquidNavigation() {
             type="button"
             onClick={() => scrollTo(link.href)}
             className={`text-3xl font-syne font-bold transition ${
-              i === 0 ? 'liquid-gradient' : 'text-white/60 hover:text-cyan-neon'
+              i === 0 ? 'liquid-gradient' : 'text-white/50 hover:text-cyan-neon'
             }`}
           >
             {link.name}
