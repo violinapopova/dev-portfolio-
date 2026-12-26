@@ -61,7 +61,7 @@ export const SITE = {
   counters: {
     yearsRn: 11,
     appsShipped: 50,
-    conferences: 10,
+    conferences: 15,
     countries: 8,
   },
   footerTag: 'Portfolio by Violina Popova',
