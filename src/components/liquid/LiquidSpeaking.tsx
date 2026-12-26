@@ -160,7 +160,9 @@ export function LiquidSpeaking() {
                     <img
                       src={img.src}
                       alt={img.alt}
-                      className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                      className={`h-full w-full object-cover transition-transform duration-500 group-hover:scale-105 ${
+                        img.src.includes('next-app-devcon') ? 'object-top' : ''
+                      }`}
                       loading={index < 8 ? 'eager' : 'lazy'}
                       decoding="async"
                       onError={(e) => {

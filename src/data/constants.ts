@@ -157,10 +157,34 @@ export const LIQUID_PROJECTS: LiquidProject[] = [
 
 export const GALLERY_IMAGES: GalleryImage[] = [
   {
+    src: '/images/gallery/react-day-berlin.jpg',
+    alt: 'React Day Berlin',
+    event: 'React Day Berlin · Berlin, Germany 2026',
+    size: 'large',
+  },
+  {
+    src: '/images/gallery/heapcon.jpg',
+    alt: 'Heapcon Belgrade',
+    event: 'Heapcon · Belgrade, Serbia 2026',
+    size: 'large',
+  },
+  {
+    src: '/images/gallery/react-advanced-london-2026.jpg',
+    alt: 'React Advanced London 2026',
+    event: 'React Advanced London · London, UK 2026',
+    size: 'large',
+  },
+  {
+    src: '/images/gallery/next-app-devcon.jpg',
+    alt: 'next.app devCon Berlin',
+    event: 'next.app devCon · Berlin, Germany 2026',
+    size: 'medium',
+  },
+  {
     src: '/images/gallery/react-alicante.png',
     alt: 'React Alicante',
     event: 'React Alicante · Alicante, Spain 2026',
-    size: 'small',
+    size: 'medium',
   },
   {
     src: '/images/gallery/react-summit-amsterdam.jpg',
@@ -217,12 +241,6 @@ export const GALLERY_IMAGES: GalleryImage[] = [
     size: 'small',
   },
   {
-    src: '/images/gallery/rtc.jpg',
-    alt: 'RTC.ON Krakow',
-    event: 'RTC.ON Conference Krakow 2024',
-    size: 'small',
-  },
-  {
     src: '/images/gallery/rtc-on.JPG',
     alt: 'RTC.ON Krakow',
     event: 'RTC.ON Conference Krakow 2024',
@@ -261,6 +279,46 @@ export const PROJECTS: Project[] = [
 ];
 
 export const TALKS: Talk[] = [
+  {
+    title: 'Controlling Async Chaos in React with Effect-TS',
+    date: 'Dec 2026',
+    event: 'React Day Berlin | Berlin, Germany',
+    category: 'talk',
+    type: 'Replay',
+    link: null,
+  },
+  {
+    title: 'Is Your App Guessing? Let Data Decide!',
+    date: 'Nov 2026',
+    event: 'Heapcon | Belgrade, Serbia',
+    category: 'talk',
+    type: 'Replay',
+    link: null,
+  },
+  {
+    title: 'Controlling Async Chaos in React with Effect-TS',
+    date: 'Oct 2026',
+    event: 'React Advanced London Conference | London, UK',
+    category: 'talk',
+    type: 'Replay',
+    link: null,
+  },
+  {
+    title: "Zero to First Frame: Inside Your React Native App's Startup Flow",
+    date: 'Oct 2026',
+    event: 'next.app devCon | Berlin, Germany',
+    category: 'talk',
+    type: 'Replay',
+    link: null,
+  },
+  {
+    title: 'Data vs. Gut in React Native: Shipping Features When Metrics and Instincts Clash',
+    date: 'Oct 2026',
+    event: 'next.app devCon | Berlin, Germany',
+    category: 'talk',
+    type: 'Replay',
+    link: null,
+  },
   {
     title: 'Controlling Async Chaos in React with Effect-TS',
     date: '2026',
@@ -391,6 +449,7 @@ function talkEmoji(event: string): string {
   if (/Netherlands|Amsterdam/i.test(event)) return '🇳🇱';
   if (/Spain|Alicante/i.test(event)) return '🇪🇸';
   if (/Berlin/i.test(event)) return '🇩🇪';
+  if (/Serbia|Belgrade/i.test(event)) return '🇷🇸';
   return '📍';
 }
 

@@ -1,10 +1,10 @@
+import { useNavigate } from 'react-router-dom';
 import { Mail, Mic2, ChevronDown } from 'lucide-react';
 import { Reveal } from '../Reveal';
 import { SITE } from '../../data/constants';
 
 export function LiquidHero() {
-  const scrollTo = (id: string) =>
-    document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
+  const navigate = useNavigate();
 
   return (
     <section
@@ -61,7 +61,7 @@ export function LiquidHero() {
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <button
               type="button"
-              onClick={() => scrollTo('speaking')}
+              onClick={() => navigate('/speaking')}
               className="btn-liquid glass-strong rounded-2xl px-8 py-4 font-syne font-bold text-cyan-neon glow-cyan inline-flex items-center gap-2"
             >
               <Mic2 size={18} aria-hidden />
@@ -69,7 +69,7 @@ export function LiquidHero() {
             </button>
             <button
               type="button"
-              onClick={() => scrollTo('contact')}
+              onClick={() => navigate('/contact')}
               className="btn-liquid neon-border rounded-2xl px-8 py-4 font-syne font-bold text-magenta-hot inline-flex items-center gap-2"
             >
               <Mail size={18} aria-hidden />

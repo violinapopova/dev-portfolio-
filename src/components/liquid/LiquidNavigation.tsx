@@ -1,17 +1,27 @@
 import { useState } from 'react';
-import { NAV_LINKS, SITE } from '../../data/constants';
+import { useLocation, useNavigate } from 'react-router-dom';
+import { NAV_LINKS, SITE, type NavLink } from '../../data/constants';
 import { useScrollSpy } from '../../hooks/useScrollSpy';
 
 const SECTION_IDS = NAV_LINKS.map((l) => l.section);
 
+function pathFor(link: NavLink): string {
+  return link.section === 'hero' ? '/' : `/${link.section}`;
+}
+
 export function LiquidNavigation() {
   const [menuOpen, setMenuOpen] = useState(false);
   const active = useScrollSpy(SECTION_IDS);
-
-  const scrollTo = (href: string) => {
-    const id = href.replace('#', '');
-    document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
+  const navigate = useNavigate();
+  const location = useLocation();
+  const go = (link: NavLink) => {
     setMenuOpen(false);
+    const path = pathFor(link);
+    if (location.pathname === path) {
+      document.getElementById(link.section)?.scrollIntoView({ behavior: 'smooth' });
+      return;
+    }
+    navigate(path);
   };
 
   return (
@@ -20,7 +30,7 @@ export function LiquidNavigation() {
         <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
           <button
             type="button"
-            onClick={() => scrollTo('#hero')}
+            onClick={() => go({ name: 'Home', href: '#hero', section: 'hero' })}
             className="flex items-center gap-2 group bg-transparent border-0 cursor-pointer"
           >
             <div className="w-10 h-10 rounded-xl liquid-gradient-bg flex items-center justify-center font-bold text-sm text-base float-slow">
@@ -36,7 +46,7 @@ export function LiquidNavigation() {
               <button
                 key={link.section}
                 type="button"
-                onClick={() => scrollTo(link.href)}
+                onClick={() => go(link)}
                 className={`nav-link bg-transparent border-0 cursor-pointer font-mono text-sm ${
                   active === link.section ? 'active' : ''
                 }`}
@@ -68,7 +78,7 @@ export function LiquidNavigation() {
           <button
             key={link.section}
             type="button"
-            onClick={() => scrollTo(link.href)}
+            onClick={() => go(link)}
             className={`text-3xl font-syne font-bold transition ${
               i === 0 ? 'liquid-gradient' : 'text-white/50 hover:text-cyan-neon'
             }`}
